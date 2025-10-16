@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Calculator body -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M4,2h16c1.1,0 2,0.9 2,2v16c0,1.1 -0.9,2 -2,2H4c-1.1,0 -2,-0.9 -2,-2V4c0,-1.1 0.9,-2 2,-2z" />
+
+    <!-- Screen -->
+    <path
+        android:fillColor="@color/primary_color"
+        android:pathData="M6,6h12v4H6V6z" />
+    <!-- Numbers on screen (1 2 3) -->
+    <!-- 1 -->
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="0.5"
+        android:pathData="M8,7L8,9M7,8L9,8M7,7L8,7" />
+    <!-- 2 -->
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="0.5"
+        android:pathData="M11,7L13,7L13,8L11,8L11,9L13,9" />
+    <!-- 3 -->
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="0.5"
+        android:pathData="M15,7L17,7L17,8L15,8L17,8L17,9L15,9" />
+
+    <!-- Buttons with symbols -->
+    <!-- 4 -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M8,12h2v2H8V12z" />
+    <path
+        android:strokeColor="@color/primary_color"
+        android:strokeWidth="0.3"
+        android:pathData="M9,13L9,15M8,14L10,14" />
+    <!-- 5 -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M12,12h2v2H12V12z" />
+    <path
+        android:strokeColor="@color/primary_color"
+        android:strokeWidth="0.3"
+        android:pathData="M13,13L15,13L15,14L13,14L13,15L15,15" />
+    <!-- 6 -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M16,12h2v2H16V12z" />
+    <path
+        android:strokeColor="@color/primary_color"
+        android:strokeWidth="0.3"
+        android:pathData="M17,13L19,13L19,14L17,14L17,15L19,15" />
+    <!-- 7 -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M8,16h2v2H8V16z" />
+    <path
+        android:strokeColor="@color/primary_color"
+        android:strokeWidth="0.3"
+        android:pathData="M9,17L11,17M11,17L10,19" />
+    <!-- 8 -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M12,16h2v2H12V16z" />
+    <path
+        android:strokeColor="@color/primary_color"
+        android:strokeWidth="0.3"
+        android:pathData="M13,17L15,17L15,18L13,18L13,19L15,19L15,18L13,18" />
+    <!-- 9 -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M16,16h2v2H16V16z" />
+    <path
+        android:strokeColor="@color/primary_color"
+        android:strokeWidth="0.3"
+        android:pathData="M17,17L19,17L19,18L17,18L19,18L19,19L17,19" />
+
+    <!-- Geometry shapes -->
+    <!-- Triangle (pink) -->
+    <path
+        android:fillColor="@color/accent_color"
+        android:pathData="M18,10L20,14L16,14Z" />
+    <!-- Circle (pink) -->
+    <path
+        android:fillColor="@color/accent_color"
+        android:pathData="M14,10a1,1 0 1,0 2,0a1,1 0 1,0 -2,0" />
+    <!-- Square -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M10,10h2v2h-2z" />
+    <!-- Rectangle -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M6,10h3v1h-3z" />
+    <!-- Cube (3D shape) -->
+    <path
+        android:fillColor="@color/accent_color"
+        android:pathData="M6,8h1v1h-1z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M7,7h1v1h-1z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M8,8h1v1h-1z" />
+    <!-- Plus sign on screen -->
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="0.5"
+        android:pathData="M10,7.5L11,7.5M10.5,7L10.5,8" />
+    <!-- Equal sign on screen -->
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="0.5"
+        android:pathData="M12,7.5L14,7.5M12,8L14,8" />
+
+</vector>

@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Geometry Calculator</string>
+
+    <!-- Main Activity -->
+    <string name="title_2d_shapes">2D SHAPES</string>
+    <string name="title_3d_shapes">3D SHAPES</string>
+
+    <!-- 2D Shapes -->
+    <string name="square">Square</string>
+    <string name="rectangle">Rectangle</string>
+    <string name="triangle">Triangle</string>
+    <string name="circle">Circle</string>
+    <string name="parallelogram">Parallelogram</string>
+    <string name="trapezoid">Trapezoid</string>
+    <string name="rhombus">Rhombus</string>
+    <string name="kite">Kite</string>
+
+    <!-- 3D Shapes -->
+    <string name="cube">Cube</string>
+    <string name="cuboid">Cuboid</string>
+    <string name="cylinder">Cylinder</string>
+    <string name="cone">Cone</string>
+    <string name="sphere">Sphere</string>
+    <string name="triangular_prism">Triangular Prism</string>
+    <string name="square_pyramid">Square Pyramid</string>
+    <string name="triangular_pyramid">Triangular Pyramid</string>
+
+    <!-- Calculation Labels -->
+    <string name="calculate">Calculate</string>
+    <string name="area">Area</string>
+    <string name="perimeter">Perimeter</string>
+    <string name="volume">Volume</string>
+    <string name="surface_area">Surface Area</string>
+    <string name="base_area">Base Area</string>
+    <string name="lateral_area">Lateral Area</string>
+
+    <!-- Input Hints -->
+    <string name="enter_side_length">Enter side length</string>
+    <string name="enter_length">Enter length</string>
+    <string name="enter_width">Enter width</string>
+    <string name="enter_base">Enter base</string>
+    <string name="enter_height">Enter height</string>
+    <string name="enter_radius">Enter radius</string>
+    <string name="enter_diagonal1">Enter diagonal 1</string>
+    <string name="enter_diagonal2">Enter diagonal 2</string>
+    <string name="enter_side_a">Enter side A</string>
+    <string name="enter_side_b">Enter side B</string>
+    <string name="enter_side_c">Enter side C</string>
+    <string name="enter_side_d">Enter side D</string>
+    <string name="enter_slant_height">Enter slant height</string>
+
+    <!-- Results -->
+    <string name="result_area">Area: %s</string>
+    <string name="result_perimeter">Perimeter: %s</string>
+    <string name="result_volume">Volume: %s</string>
+    <string name="result_surface_area">Surface Area: %s</string>
+
+    <!-- Additional strings -->
+    <string name="enter_base1">Enter base 1</string>
+    <string name="enter_base2">Enter base 2</string>
+    <string name="enter_base_area">Enter base area</string>
+    <string name="enter_perimeter">Enter perimeter</string>
+    <string name="optional">Optional</string>
+    <string name="todo">TODO</string>
+    <string name="todo1">TODO</string>
+    <string name="todo2" />
+</resources>
